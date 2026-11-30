@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "vcraft-reborn",
+  "version": "2.0.6+26.3",
+  "name": "VCraft 2.0",
+  "description": "Nexora enhances Minecraft with polished client-side visuals, smoother interactions, atmospheric effects, and quality-of-life improvements while keeping the vanilla experience familiar.",
+  "authors": [
+    "XylophVex_99"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+  "license": "LicenseRef-Proprietary",
+  "icon": "assets/vcraft-reborn/icon.png",
+  "accessWidener": "vcraft-reborn.accesswidener",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vcraft.reborn.VCraftReborn"
+    ],
+    "client": [
+      "com.vcraft.reborn.client.VCraftClient"
+    ],
+    "modmenu": [
+      "com.vcraft.reborn.client.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "vcraft-reborn.mixins.json",
+    {
+      "config": "vcraft-reborn.client.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "vcraft-visuality.client.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "advancements_reloaded.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "jars": [
+    {
+      "file": "META-INF/jars/mixinextras-fabric-0.5.0.jar"
+    },
+    {
+      "file": "META-INF/jars/discord-rpc-stripped-1.6.2.jar"
+    }
+  ],
+  "depends": {
+    "fabricloader": "\u003e\u003d0.16.0",
+    "minecraft": "~26.3",
+    "java": "\u003e\u003d25",
+    "fabric-api": "*"
+  }
+}

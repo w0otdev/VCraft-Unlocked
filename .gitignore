@@ -1,0 +1,48 @@
+# Local patch/build helpers; the exported mod source lives under full-source/src.
+/*.ps1
+/full-source/README.txt
+/lite-src/
+/tests-lite/
+/tools-src/
+
+# Local artifacts, backups and downloaded tooling
+/analysis/
+/backups/
+/build/
+/dist/
+/tools/
+/logs/
+
+# Generated decompilation reports and packaged dependencies
+/full-source/reports/
+/full-source/src/main/resources/META-INF/jars/
+/full-source/src/main/resources/META-INF/MANIFEST.MF
+
+# Java/Gradle build output and caches
+**/build/
+**/.gradle/
+**/out/
+**/target/
+*.class
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+*.hprof
+hs_err_pid*.log
+replay_pid*.log
+
+# Temporary files and local editor/OS state
+*.log
+*.tmp
+*.temp
+*.bak
+*~
+*.swp
+*.swo
+/.cache/
+/tmp/
+/temp/
+/.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini

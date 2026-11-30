@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.vcraft.reborn.client.advancements.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "AdvancementTreeMixin",
+    "ChatComponentAdvancementMessageMixin",
+    "ClientAdvancementsChatMixin",
+    "MinecraftClientMixin",
+    "PauseScreenMixin",
+    "TreeNodePositionMixin"
+  ]
+}

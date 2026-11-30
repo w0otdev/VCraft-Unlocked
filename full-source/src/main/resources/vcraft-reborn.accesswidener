@@ -1,0 +1,28 @@
+classTweaker v1 official
+accessible field net/minecraft/client/gui/screens/Screen renderables Ljava/util/List;
+accessible field net/minecraft/client/model/geom/ModelPart children Ljava/util/Map;
+accessible field net/minecraft/client/KeyMapping key Lcom/mojang/blaze3d/platform/InputConstants$Key;
+accessible field net/minecraft/client/model/object/equipment/ElytraModel rightWing Lnet/minecraft/client/model/geom/ModelPart;
+accessible field net/minecraft/client/model/object/equipment/ElytraModel leftWing Lnet/minecraft/client/model/geom/ModelPart;
+accessible class net/minecraft/world/item/BrushItem$DustParticlesDelta
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties offsetFunction Lnet/minecraft/world/level/block/state/BlockBehaviour$OffsetFunction;
+accessible field net/minecraft/world/entity/vehicle/boat/AbstractBoat PADDLE_SPEED F
+accessible field net/minecraft/world/entity/vehicle/boat/AbstractBoat paddlePositions [F
+accessible field net/minecraft/client/model/geom/ModelPart$Cube polygons [Lnet/minecraft/client/model/geom/ModelPart$Polygon;
+accessible method net/minecraft/client/gui/components/AbstractSliderButton getSprite ()Lnet/minecraft/resources/Identifier;
+accessible method net/minecraft/client/gui/components/AbstractSliderButton getHandleSprite ()Lnet/minecraft/resources/Identifier;
+accessible method net/minecraft/client/gui/components/AbstractWidget onDrag (Lnet/minecraft/client/input/MouseButtonEvent;DD)V
+extendable method net/minecraft/client/gui/components/EditBox onValueChange (Ljava/lang/String;)V
+accessible field net/minecraft/client/multiplayer/ClientLevel skyFlashTime I
+
+# Remove Reloading Screen
+accessible field net/minecraft/client/gui/Gui overlay Lnet/minecraft/client/gui/screens/Overlay;
+accessible class net/minecraft/client/resources/server/ServerPackManager$ServerPackData
+accessible field net/minecraft/client/gui/font/FontManager fontSets Ljava/util/Map;
+accessible field net/minecraft/client/renderer/texture/TextureAtlas texturesByName Ljava/util/Map;
+accessible field net/minecraft/client/resources/SplashManager splashes Ljava/util/List;
+accessible class net/minecraft/client/renderer/texture/TextureManager$PendingReload
+accessible field net/minecraft/client/renderer/texture/TextureManager resourceManager Lnet/minecraft/server/packs/resources/ResourceManager;
+accessible method net/minecraft/client/renderer/texture/TextureManager loadContentsSafe (Lnet/minecraft/resources/Identifier;Lnet/minecraft/client/renderer/texture/ReloadableTexture;)Lnet/minecraft/client/renderer/texture/TextureContents;
+accessible method net/minecraft/util/ARGB from8BitChannel (I)F
+extendable class net/minecraft/server/packs/resources/PreparableReloadListener$SharedState

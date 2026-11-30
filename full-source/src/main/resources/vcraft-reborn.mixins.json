@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.vcraft.reborn.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ThrownEnderpearlImpactMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

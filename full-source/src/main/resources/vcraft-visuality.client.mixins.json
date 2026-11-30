@@ -1,0 +1,23 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.vcraft.reborn.mixin.client.visuality",
+	"mixinextras": {
+		"minVersion": "0.5.0"
+	},
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"BlockMixin",
+		"BubbleParticleBiomeColorMixin",
+		"CreeperEntityMixin",
+		"EntityMixin",
+		"LivingEntityMixin",
+		"ParticleEngineBubbleColorMixin",
+		"SlimeEntityMixin",
+		"WeatherColumnInstanceRainColorMixin",
+		"WeatherEffectRendererRainColorMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}
